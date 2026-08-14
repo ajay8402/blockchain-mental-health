@@ -1,0 +1,17 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+contract FileStorage {
+    mapping(address => string) private fileHashes;
+
+    event FileUploaded(address indexed user, string fileHash);
+
+    function uploadFile(string memory _fileHash) public {
+        fileHashes[msg.sender] = _fileHash;
+        emit FileUploaded(msg.sender, _fileHash);
+    }
+
+    function getFile() public view returns (string memory) {
+        return fileHashes[msg.sender];
+    }
+}

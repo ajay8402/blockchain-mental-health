@@ -1,0 +1,106 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: url('/Users/jrahu/Bu/blockchain-mental-health/mental-health-frontend/public/blur-hospital.jpg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Main Dashboard Container */
+.dashboard {
+  background-color: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Headings */
+.dashboard h2 {
+  font-size: 2rem;
+  color: #1e40af;
+  margin-bottom: 25px;
+}
+
+/* Section blocks */
+.section {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+/* Labels */
+.section label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #e00f0f;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 8px;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+.upload-btn {
+  background-color: #059669;
+}
+
+.upload-btn:hover {
+  background-color: #047857;
+}
+
+/* IPFS Result */
+.result {
+  background: #e0f2fe;
+  padding: 12px;
+  border-left: 4px solid #0284c7;
+  margin-top: 25px;
+  border-radius: 6px;
+  word-break: break-word;
+}
+
+.result a {
+  text-decoration: none;
+  color: #1d4ed8;
+  font-weight: 500;
+}
+
+/* Hide Hyperlinks if any */
+a.nav-link {
+  display: none !important;
+}
